@@ -34,10 +34,10 @@ window.APP = {
     success: {
       bg: 'checked-in-bg.webp',          // hapus baris bleed di bawah
       bleed: 300,
-      nama:    { x: 50, y: 52.5, w: 77, h: 9.2, size: 8, weight: 700, lineHeight: 1.1, lines: 2, min: 3.5 },
-      divisi:  { x: 50, y: 58, w: 84, h: 6,  size: 5, weight: 500, color: '#F0D678', min: 3.2 },
-      waktu:   { x: 50, y: 65, size: 4, weight: 500, color: 'rgba(255,255,255,.88)' },
-      catatan: { x: 50, y: 68, w: 80, size: 3.4, weight: 500, color: '#F0D678' }                // "sudah check-in sebelumnya"
+      nama:    { x: 50, y: 53, w: 77, h: 9.2, size: 8, weight: 700, lineHeight: 1.1, lines: 2, min: 3.5 },
+      divisi:  { x: 50, y: 60, w: 84, h: 6,  size: 5, weight: 500, color: '#F0D678', min: 3.2 },
+      waktu:   { x: 50, y: 67, size: 4, weight: 500, color: 'rgba(255,255,255,.88)' },
+      catatan: { x: 50, y: 69, w: 80, size: 3.4, weight: 500, color: '#F0D678' }                // "sudah check-in sebelumnya"
     },
 
     // Tampilan landscape (HP diputar): kanvas desain 1920 x 1080, gambar latar 2520 x 1080 (300 px kiri & kanan = bleed).
