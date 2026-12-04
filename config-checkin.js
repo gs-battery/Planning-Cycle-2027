@@ -8,7 +8,7 @@
 //   jadi simpan semua yang penting di area tengah y = 300 s/d 2220. Isi bleed: 0 bila gambar 1080 x 1920.
 // ======================================================================
 window.APP = {
-  CHECKIN_API_URL: 'https://script.google.com/macros/s/AKfycbwshTczi7I7VZ05iLgT8pVOaW2KoO1BySEJJLBghiprZZ5IUOBSarUsjpB3Ty55xDdp/exec',
+  CHECKIN_API_URL: 'https://script.google.com/macros/s/AKfycbwxy93YdsPcucIWoOtMC3TCVBT15S8BO97xYacbhKwd25ZoygjmGAIyqpaaIqV0YsGh/exec',
 
   VIBRATE: [200, 100, 200],   // getar saat tap tombol Check-in (milidetik); false = mati
 
