@@ -24,12 +24,9 @@ window.APP = {
       bg: 'checkin-bg.webp',
       bleed: 300,
       field:   { bg: 'rgba(255,255,255,.95)', color: '#0A1A3E', border: '#F0D678', radius: 2.4, pad: 2.2, size: 4, weight: 500 },
-      tab:     { x: 50, y: 42, w: 80, size: 4, weight: 700, teksInternal: 'Internal', teksExternal: 'External' },
-      lokasi:  { x: 50, y: 48.5, w: 75, size: 3.3, padY: 1.0, weight: 700, teksKarawang: 'Karawang', teksSemarang: 'Semarang' },
-      npk:     { x: 50, y: 56, w: 80, placeholder: 'NPK (6 digits)', digits: 6 },   // digits: 6 = hanya angka & tepat 6 digit (hapus bila format NPK lain; boleh pakai inputmode: 'text')
-      nama:    { x: 50, y: 50, w: 80, placeholder: 'Full Name' },
-      company: { x: 50, y: 58, w: 80, placeholder: 'Company' },
-      tombol:  { x: 50, y: 67, w: 62, size: 5, weight: 700, color: '#0A1A3E', bg: '#F0D678', radius: 3.2, pad: 2.4, teks: 'Check-in' },
+      lokasi:  { x: 50, y: 46, w: 75, size: 3.3, padY: 1.0, weight: 700, teksKarawang: 'Karawang', teksSemarang: 'Semarang' },
+      npk:     { x: 50, y: 54.5, w: 80, placeholder: 'NPK (6 digits)', digits: 6 },   // digits: 6 = hanya angka & tepat 6 digit (hapus bila format NPK lain; boleh pakai inputmode: 'text')
+      tombol:  { x: 50, y: 64.5, w: 62, size: 5, weight: 700, color: '#0A1A3E', bg: '#F0D678', radius: 3.2, pad: 2.4, teks: 'Check-in' },
       pesan:   { x: 50, y: 76, w: 80, size: 3.4, weight: 500, color: '#ffb4b4', lineHeight: 1.3 }   // pesan galat
     },
 
@@ -50,13 +47,10 @@ window.APP = {
       width: 1920, height: 1080,
       form: {
         bg: 'checkin-bg-landscape.webp', bleed: 300,
-        tab:     { x: 70.5, y: 33.4, w: 50 },
-        lokasi:  { x: 70.5, y: 43.0, w: 40, size: 2.8, padY: 1.0},
-        npk:     { x: 70.5, y: 54.0, w: 50 },        
-        nama:    { x: 57.7, y: 50.5, w: 24.4 },      
-        company: { x: 83.3, y: 50.5, w: 24.4 },      
-        tombol:  { x: 70.5, y: 68.0, w: 50 },
-        pesan:   { x: 70.5, y: 80, w: 50 }
+        lokasi:  { x: 70.5, y: 39, w: 40, size: 2.8, padY: 1.0},
+        npk:     { x: 70.5, y: 50, w: 50 },        
+        tombol:  { x: 70.5, y: 63.5, w: 50 },
+        pesan:   { x: 70.5, y: 75.5, w: 50 }
       },
       success: {
         bg: 'checked-in-bg-landscape.webp', bleed: 300,
