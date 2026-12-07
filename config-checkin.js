@@ -47,16 +47,16 @@ window.APP = {
       width: 1920, height: 1080,
       form: {
         bg: 'checkin-bg-landscape.webp', bleed: 300,
-        lokasi:  { x: 70.5, y: 39, w: 40, size: 2.8, padY: 1.0},
+        lokasi:  { x: 70.5, y: 36, w: 40, size: 2.8, padY: 1.0},
         npk:     { x: 70.5, y: 50, w: 50 },        
-        tombol:  { x: 70.5, y: 63.5, w: 50 },
+        tombol:  { x: 70.5, y: 65, w: 50 },
         pesan:   { x: 70.5, y: 75.5, w: 50 }
       },
       success: {
         bg: 'checked-in-bg-landscape.webp', bleed: 300,
         nama:    { x: 70.5, y: 44, w: 50, h: 17 },
         divisi:  { x: 70.5, y: 57, w: 50, h: 7 },
-        waktu:   { x: 70.5, y: 67 },
+        waktu:   { x: 70.5, y: 69 },
         catatan: { x: 70.5, y: 75, w: 50 }
       }
     }
