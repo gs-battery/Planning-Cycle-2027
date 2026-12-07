@@ -24,8 +24,8 @@ window.APP = {
       bg: 'checkin-bg.webp',
       bleed: 300,
       field:   { bg: 'rgba(255,255,255,.95)', color: '#0A1A3E', border: '#F0D678', radius: 2.4, pad: 2.2, size: 4, weight: 500 },
-      lokasi:  { x: 50, y: 46, w: 75, size: 3.3, padY: 1.0, weight: 700, teksKarawang: 'Karawang', teksSemarang: 'Semarang' },
-      npk:     { x: 50, y: 54.5, w: 80, placeholder: 'NPK (6 digits)', digits: 6 },   // digits: 6 = hanya angka & tepat 6 digit (hapus bila format NPK lain; boleh pakai inputmode: 'text')
+      lokasi:  { x: 50, y: 46, w: 75, size: 4, padY: 1.0, weight: 700, teksKarawang: 'Karawang', teksSemarang: 'Semarang' },
+      npk:     { x: 50, y: 54.5, w: 80, placeholder: 'NPK (6 digits)', digits: 6 },   // digits: 6 = hanya angka & tepat 6 digit
       tombol:  { x: 50, y: 64.5, w: 62, size: 5, weight: 700, color: '#0A1A3E', bg: '#F0D678', radius: 3.2, pad: 2.4, teks: 'Check-in' },
       pesan:   { x: 50, y: 76, w: 80, size: 3.4, weight: 500, color: '#ffb4b4', lineHeight: 1.3 }   // pesan galat
     },
@@ -34,10 +34,10 @@ window.APP = {
     success: {
       bg: 'checked-in-bg.webp',          // hapus baris bleed di bawah
       bleed: 300,
-      nama:    { x: 50, y: 53, w: 77, h: 9.2, size: 8, weight: 700, lineHeight: 1.1, lines: 2, min: 3.5 },
+      nama:    { x: 50, y: 55, w: 77, h: 9.2, size: 8, weight: 700, lineHeight: 1.1, lines: 2, min: 3.5 },
       divisi:  { x: 50, y: 60, w: 84, h: 6,  size: 5, weight: 500, color: '#F0D678', min: 3.2 },
       waktu:   { x: 50, y: 67, size: 4, weight: 500, color: 'rgba(255,255,255,.88)' },
-      catatan: { x: 50, y: 69, w: 80, size: 3.4, weight: 500, color: '#F0D678' }                // "sudah check-in sebelumnya"
+      catatan: { x: 50, y: 70, w: 80, size: 3.4, weight: 500, color: '#F0D678' }                // "sudah check-in sebelumnya"
     },
 
     // Tampilan landscape (HP diputar): kanvas desain 1920 x 1080, gambar latar 2520 x 1080 (300 px kiri & kanan = bleed).
