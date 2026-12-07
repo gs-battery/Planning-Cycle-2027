@@ -27,7 +27,7 @@ window.APP = {
       lokasi:  { x: 50, y: 46, w: 75, size: 4, padY: 1.0, weight: 700, teksKarawang: 'Karawang', teksSemarang: 'Semarang' },
       npk:     { x: 50, y: 54.5, w: 80, placeholder: 'NPK (6 digits)', digits: 6 },   // digits: 6 = hanya angka & tepat 6 digit
       tombol:  { x: 50, y: 64.5, w: 62, size: 5, weight: 700, color: '#0A1A3E', bg: '#F0D678', radius: 3.2, pad: 2.4, teks: 'Check-in' },
-      pesan:   { x: 50, y: 76, w: 80, size: 3.4, weight: 500, color: '#ffb4b4', lineHeight: 1.3 }   // pesan galat
+      pesan:   { x: 50, y: 79, w: 80, size: 3.4, weight: 500, color: '#ffb4b4', lineHeight: 1.3 }   // pesan galat
     },
 
     // Layar 2: Check-in Completed
@@ -50,7 +50,7 @@ window.APP = {
         lokasi:  { x: 70.5, y: 36, w: 40, size: 2.8, padY: 1.0},
         npk:     { x: 70.5, y: 50, w: 50 },        
         tombol:  { x: 70.5, y: 65, w: 50 },
-        pesan:   { x: 70.5, y: 75.5, w: 50 }
+        pesan:   { x: 70.5, y: 80, w: 50 }
       },
       success: {
         bg: 'checked-in-bg-landscape.webp', bleed: 300,
