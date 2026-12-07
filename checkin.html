@@ -226,17 +226,10 @@ function setLoc(v){
   [[lK,'karawang'],[lS,'semarang']].forEach(function(p){
     var on=v===p[1]; p[0].classList.toggle('on',on); p[0].setAttribute('aria-checked',on);
   });
-  if(v==='semarang'){
-    ND=0; iK.maxLength=7; iK.setAttribute('inputmode','numeric');
-    iK.placeholder='S + 6 digits (e.g., S123456)'; iK.setAttribute('aria-label',iK.placeholder);
-    var d=iK.value.replace(/^[Ss]/,'').replace(/\D/g,'').slice(0,6);
-    iK.value='S'+d;
-  }else{
-    ND=ND0; iK.maxLength=ND0||30;
-    iK.setAttribute('inputmode',ND0?'numeric':((F.npk&&F.npk.inputmode)||'text'));
-    iK.placeholder='NPK (6 digits)'; iK.setAttribute('aria-label',iK.placeholder);
-    iK.value=iK.value.replace(/^[Ss]/,'').replace(/\D/g,'').slice(0,ND0||6);
-  }
+  ND=ND0; iK.maxLength=ND0||30; // Karawang & Semarang sama: cukup 6 digit angka (awalan "S" Semarang ditambahkan server)
+  iK.setAttribute('inputmode',ND0?'numeric':((F.npk&&F.npk.inputmode)||'text'));
+  iK.placeholder='NPK (6 digits)'; iK.setAttribute('aria-label',iK.placeholder);
+  iK.value=iK.value.replace(/\D/g,'').slice(0,ND0||6);
   err('');
 }
 lK.onclick=function(){setLoc('karawang');};
@@ -321,14 +314,9 @@ function submit(){
   if(sending||offline())return;
   err(''); var body;
   var k=iK.value.trim();
-  if(loc==='semarang'){
-    if(!/^S\d{6}$/i.test(k))return err('Semarang NPK must be S followed by 6 digits (e.g., S123456).',[iK]);
-    body=['internal',k.toUpperCase(),'semarang'];
-  }else{
-    if(!k)return err('NPK is required.',[iK]);
-    if(ND0&&k.length!==ND0)return err('Karawang NPK must be '+ND0+' digits.',[iK]);
-    body=['internal',k,'karawang'];
-  }
+  if(!k)return err('NPK is required.',[iK]);
+  if(ND0&&k.length!==ND0)return err((loc==='semarang'?'Semarang':'Karawang')+' NPK must be '+ND0+' digits.',[iK]);
+  body=['internal',k,loc]; // Semarang: server menambahkan awalan "S" sendiri
   if(!apiOk)return err('Server address is not configured (CHECKIN_API_URL in config-checkin.js).');
   busy(true);
   send(body,0).then(function(r){busy(false);done(r);})
@@ -338,16 +326,8 @@ function submit(){
 bT.onclick=function(){if(submit())buzz();}; // vibrate only on button tap, and only when data is valid
 iK.onkeydown=function(e){if(e.key==='Enter')submit();};
 iK.addEventListener('input',function(){iK.classList.remove('bad');});
-iK.addEventListener('input',function(){ // enforce NPK format based on selected location
-  if(loc==='semarang'){
-    var d=iK.value.replace(/^[Ss]/,'').replace(/\D/g,'').slice(0,6);
-    if(iK.value!=='S'+d){
-      iK.value='S'+d;
-      try{iK.setSelectionRange(iK.value.length,iK.value.length);}catch(e){}
-    }
-  }else if(ND){
-    iK.value=iK.value.replace(/\D/g,'').slice(0,ND);
-  }
+iK.addEventListener('input',function(){ // NPK: hanya angka, maksimal 6 digit (sama untuk Karawang & Semarang)
+  if(ND)iK.value=iK.value.replace(/\D/g,'').slice(0,ND);
 });
 
 /* ---------- start ---------- */
